@@ -97,6 +97,7 @@
 | [2196-create-binary-tree-from-descriptions](https://github.com/ChilliRoger/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ChilliRoger/LeetCode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/ChilliRoger/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/ChilliRoger/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/ChilliRoger/LeetCode/tree/main/2319-check-if-matrix-is-x-matrix/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ChilliRoger/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ChilliRoger/LeetCode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -337,6 +338,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ChilliRoger/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ChilliRoger/LeetCode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ChilliRoger/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/ChilliRoger/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/ChilliRoger/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ChilliRoger/LeetCode/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ChilliRoger/LeetCode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
@@ -512,6 +514,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ChilliRoger/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/ChilliRoger/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/ChilliRoger/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/ChilliRoger/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/ChilliRoger/LeetCode/tree/main/2540-minimum-common-value/) | Easy |
 | [2615-sum-of-distances](https://github.com/ChilliRoger/LeetCode/tree/main/2615-sum-of-distances/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ChilliRoger/LeetCode/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
@@ -902,6 +905,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0796-rotate-string](https://github.com/ChilliRoger/LeetCode/tree/main/0796-rotate-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/ChilliRoger/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3474-lexicographically-smallest-generated-string](https://github.com/ChilliRoger/LeetCode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
