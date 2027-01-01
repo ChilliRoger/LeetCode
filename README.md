@@ -666,6 +666,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ChilliRoger/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ChilliRoger/LeetCode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0268-missing-number](https://github.com/ChilliRoger/LeetCode/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/ChilliRoger/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/ChilliRoger/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ChilliRoger/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ChilliRoger/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -1302,4 +1303,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ChilliRoger/LeetCode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/ChilliRoger/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
