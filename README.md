@@ -343,6 +343,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ChilliRoger/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/ChilliRoger/LeetCode/tree/main/1758-minimum-changes-to-make-alternating-binary-string/) | Easy |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/ChilliRoger/LeetCode/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/ChilliRoger/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ChilliRoger/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ChilliRoger/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/ChilliRoger/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -544,6 +545,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ChilliRoger/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ChilliRoger/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/ChilliRoger/LeetCode/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/ChilliRoger/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ChilliRoger/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ChilliRoger/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/ChilliRoger/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
